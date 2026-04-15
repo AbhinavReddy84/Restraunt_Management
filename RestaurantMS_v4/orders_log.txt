@@ -1,0 +1,706 @@
+========================================
+         RESTAURANT BILL RECEIPT        
+========================================
+Order ID  : 1
+Customer  : Hershel Shaun Menezes
+Table     : 06
+Date/Time : 18-03-2026 10:24:21
+----------------------------------------
+Item                      Price
+----------------------------------------
+Butter Chicken       Rs.  280.00
+Dosa                 Rs.   50.00
+----------------------------------------
+TOTAL                Rs.  330.00
+========================================
+Status    : PENDING
+
+========================================
+         RESTAURANT BILL RECEIPT        
+========================================
+Order ID  : 2
+Customer  : Dhanunjay
+Table     : 05
+Date/Time : 18-03-2026 10:28:12
+----------------------------------------
+Item                      Price
+----------------------------------------
+French Fries         Rs.  100.00
+Pav Bhaji            Rs.   60.00
+Veg Biryani          Rs.  220.00
+Ice Cream            Rs.   80.00
+----------------------------------------
+TOTAL                Rs.  460.00
+========================================
+Status    : PENDING
+
+========================================
+         RESTAURANT BILL RECEIPT        
+========================================
+Order ID  : 1
+Customer  : Hershel
+Table     : 04
+Date/Time : 18-03-2026 10:33:49
+----------------------------------------
+Item                      Price
+----------------------------------------
+Veg Biryani          Rs.  220.00
+Dal Makhani          Rs.  200.00
+Vada Pav             Rs.   25.00
+----------------------------------------
+TOTAL                Rs.  445.00
+========================================
+Status    : PENDING
+
+========================================
+         RESTAURANT BILL RECEIPT        
+========================================
+Order ID  : 2
+Customer  : abhinav
+Table     : 14
+Date/Time : 18-03-2026 10:37:26
+----------------------------------------
+Item                      Price
+----------------------------------------
+Chicken Biryani      Rs.  180.00
+Veg Biryani          Rs.  220.00
+Ice Cream            Rs.   80.00
+----------------------------------------
+TOTAL                Rs.  480.00
+========================================
+Status    : PENDING
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 1
+Customer  : abhinav
+Table     : 14
+Date/Time : 18-03-2026 10:51:51
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Samosa               Rs.  30.00
+[N] Chicken Wings        Rs. 160.00
+[N] Fish Amritsari       Rs. 180.00
+------------------------------------------
+TOTAL                    Rs. 370.00
+==========================================
+Payment   : Pending
+Status    : PENDING
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 1
+Customer  : abhinav
+Table     : 14
+Date/Time : 18-03-2026 10:51:51
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Samosa               Rs.  30.00
+[N] Chicken Wings        Rs. 160.00
+[N] Fish Amritsari       Rs. 180.00
+------------------------------------------
+TOTAL                    Rs. 370.00
+==========================================
+Payment   : UPI
+Status    : PAID
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 2
+Customer  : asdf
+Table     : 12
+Date/Time : 18-03-2026 10:52:57
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Veg Spring Roll      Rs.  90.00
+[V] Paneer Tikka         Rs. 150.00
+[V] Samosa               Rs.  30.00
+------------------------------------------
+TOTAL                    Rs. 270.00
+==========================================
+Payment   : Pending
+Status    : PENDING
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 2
+Customer  : asdf
+Table     : 12
+Date/Time : 18-03-2026 10:52:57
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Veg Spring Roll      Rs.  90.00
+[V] Paneer Tikka         Rs. 150.00
+[V] Samosa               Rs.  30.00
+------------------------------------------
+TOTAL                    Rs. 270.00
+==========================================
+Payment   : Cash
+Status    : PAID
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 3
+Customer  : hershel
+Table     : 04
+Date/Time : 18-03-2026 10:54:09
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Paneer Tikka         Rs. 150.00
+[N] Chicken Wings        Rs. 160.00
+[N] Fish Amritsari       Rs. 180.00
+[V] Palak Paneer         Rs. 240.00
+[V] Ice Cream            Rs.  80.00
+[V] Mango Lassi          Rs.  70.00
+------------------------------------------
+TOTAL                    Rs. 880.00
+==========================================
+Payment   : Pending
+Status    : PENDING
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 3
+Customer  : hershel
+Table     : 04
+Date/Time : 18-03-2026 10:54:09
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Paneer Tikka         Rs. 150.00
+[N] Chicken Wings        Rs. 160.00
+[N] Fish Amritsari       Rs. 180.00
+[V] Palak Paneer         Rs. 240.00
+[V] Ice Cream            Rs.  80.00
+[V] Mango Lassi          Rs.  70.00
+------------------------------------------
+TOTAL                    Rs. 880.00
+==========================================
+Payment   : Cash
+Status    : PAID
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 1
+Customer  : Shaun
+Table     : 4
+Date/Time : 25-03-2026 10:35:35
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] gobi manchurian dry  Rs. 130.00
+[V] Palak Paneer         Rs. 240.00
+[N] Butter Chicken       Rs. 280.00
+[V] Samosa               Rs.  30.00
+------------------------------------------
+TOTAL                    Rs. 680.00
+==========================================
+Payment   : Pending
+Status    : PENDING
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 1
+Customer  : Shaun
+Table     : 4
+Date/Time : 25-03-2026 10:35:35
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] gobi manchurian dry  Rs. 130.00
+[V] Palak Paneer         Rs. 240.00
+[N] Butter Chicken       Rs. 280.00
+[V] Samosa               Rs.  30.00
+------------------------------------------
+TOTAL                    Rs. 680.00
+==========================================
+Payment   : UPI
+Status    : PAID
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 1
+Customer  : shgaun
+Table     : 3
+Date/Time : 25-03-2026 11:05:13
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Samosa               Rs.  30.00
+[V] Paneer Tikka         Rs. 150.00
+[V] Veg Spring Roll      Rs.  90.00
+[N] Chicken Wings        Rs. 160.00
+[N] Fish Amritsari       Rs. 180.00
+------------------------------------------
+TOTAL                    Rs. 610.00
+==========================================
+Payment   : Pending
+Status    : PENDING
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 1
+Customer  : shgaun
+Table     : 3
+Date/Time : 25-03-2026 11:05:13
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Samosa               Rs.  30.00
+[V] Paneer Tikka         Rs. 150.00
+[V] Veg Spring Roll      Rs.  90.00
+[N] Chicken Wings        Rs. 160.00
+[N] Fish Amritsari       Rs. 180.00
+------------------------------------------
+TOTAL                    Rs. 610.00
+==========================================
+Payment   : UPI
+Status    : PAID
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 2
+Customer  : vv
+Table     : xc
+Date/Time : 25-03-2026 11:07:46
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Paneer Tikka         Rs. 150.00
+[V] Paneer Tikka         Rs. 150.00
+[V] Paneer Tikka         Rs. 150.00
+------------------------------------------
+TOTAL                    Rs. 450.00
+==========================================
+Payment   : Pending
+Status    : PENDING
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 2
+Customer  : vv
+Table     : xc
+Date/Time : 25-03-2026 11:07:46
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Paneer Tikka         Rs. 150.00
+[V] Paneer Tikka         Rs. 150.00
+[V] Paneer Tikka         Rs. 150.00
+------------------------------------------
+TOTAL                    Rs. 450.00
+==========================================
+Payment   : Card
+Status    : PAID
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 1
+Customer  : sad
+Table     : 3
+Date/Time : 25-03-2026 11:13:00
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Veg Spring Roll      Rs.  90.00
+[N] Butter Chicken       Rs. 280.00
+[V] Palak Paneer         Rs. 240.00
+------------------------------------------
+TOTAL                    Rs. 610.00
+==========================================
+Payment   : Pending
+Status    : PENDING
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 1
+Customer  : sad
+Table     : 3
+Date/Time : 25-03-2026 11:13:00
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Veg Spring Roll      Rs.  90.00
+[N] Butter Chicken       Rs. 280.00
+[V] Palak Paneer         Rs. 240.00
+------------------------------------------
+TOTAL                    Rs. 610.00
+==========================================
+Payment   : UPI
+Status    : PAID
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 2
+Customer  : fgfd
+Table     : 3
+Date/Time : 25-03-2026 11:13:46
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Veg Spring Roll      Rs.  90.00
+[N] Chicken Wings        Rs. 160.00
+[N] Fish Amritsari       Rs. 180.00
+[V] Dal Makhani          Rs. 200.00
+------------------------------------------
+TOTAL                    Rs. 630.00
+==========================================
+Payment   : Pending
+Status    : PENDING
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 3
+Customer  : safgfg
+Table     : 4
+Date/Time : 25-03-2026 11:14:15
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Paneer Tikka         Rs. 150.00
+[V] Masala Chai          Rs.  30.00
+[V] Ice Cream            Rs.  80.00
+[N] Chicken Biryani      Rs. 300.00
+------------------------------------------
+TOTAL                    Rs. 560.00
+==========================================
+Payment   : Pending
+Status    : PENDING
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 2
+Customer  : fgfd
+Table     : 3
+Date/Time : 25-03-2026 11:13:46
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Veg Spring Roll      Rs.  90.00
+[N] Chicken Wings        Rs. 160.00
+[N] Fish Amritsari       Rs. 180.00
+[V] Dal Makhani          Rs. 200.00
+------------------------------------------
+TOTAL                    Rs. 630.00
+==========================================
+Payment   : Cash
+Status    : PAID
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 3
+Customer  : safgfg
+Table     : 4
+Date/Time : 25-03-2026 11:14:15
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Paneer Tikka         Rs. 150.00
+[V] Masala Chai          Rs.  30.00
+[V] Ice Cream            Rs.  80.00
+[N] Chicken Biryani      Rs. 300.00
+------------------------------------------
+TOTAL                    Rs. 560.00
+==========================================
+Payment   : UPI
+Status    : PAID
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 4
+Customer  : hersahsle
+Table     : 4
+Date/Time : 25-03-2026 11:32:55
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Samosa               Rs.  30.00
+[V] Paneer Tikka         Rs. 150.00
+[V] Veg Spring Roll      Rs.  90.00
+[N] Chicken Wings        Rs. 160.00
+[N] Fish Amritsari       Rs. 180.00
+------------------------------------------
+TOTAL                    Rs. 610.00
+==========================================
+Payment   : Pending
+Status    : PENDING
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 4
+Customer  : hersahsle
+Table     : 4
+Date/Time : 25-03-2026 11:32:55
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Samosa               Rs.  30.00
+[V] Paneer Tikka         Rs. 150.00
+[V] Veg Spring Roll      Rs.  90.00
+[N] Chicken Wings        Rs. 160.00
+[N] Fish Amritsari       Rs. 180.00
+------------------------------------------
+TOTAL                    Rs. 610.00
+==========================================
+Payment   : UPI
+Status    : PAID
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 1
+Customer  : dhanu
+Table     : 3
+Date/Time : 01-04-2026 09:32:29
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Veg Biryani          Rs. 220.00
+[V] Veg Biryani          Rs. 220.00
+------------------------------------------
+TOTAL                    Rs. 440.00
+==========================================
+Payment   : Pending
+Status    : PENDING
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 1
+Customer  : dhanu
+Table     : 3
+Date/Time : 01-04-2026 09:32:29
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Veg Biryani          Rs. 220.00
+[V] Veg Biryani          Rs. 220.00
+------------------------------------------
+TOTAL                    Rs. 440.00
+==========================================
+Payment   : UPI
+Status    : PAID
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 1
+Customer  : df
+Table     : 5
+Date/Time : 01-04-2026 09:46:51
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] 1234                 Rs.  25.00
+[V] French Fries         Rs. 100.00
+------------------------------------------
+TOTAL                    Rs. 125.00
+==========================================
+Payment   : Pending
+Status    : PENDING
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 1
+Customer  : df
+Table     : 5
+Date/Time : 01-04-2026 09:46:51
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] 1234                 Rs.  25.00
+[V] French Fries         Rs. 100.00
+------------------------------------------
+TOTAL                    Rs. 125.00
+==========================================
+Payment   : Card
+Status    : PAID
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 1
+Customer  : qerrt
+Table     : 4
+Date/Time : 01-04-2026 09:54:49
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Dal Makhani          Rs. 200.00
+[N] Fish Amritsari       Rs. 180.00
+[V] Veg Spring Roll      Rs.  90.00
+[N] Chicken Wings        Rs. 160.00
+[N] Fish Amritsari       Rs. 180.00
+[V] Dal Makhani          Rs. 200.00
+------------------------------------------
+TOTAL                    Rs.1010.00
+==========================================
+Payment   : Pending
+Status    : PENDING
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 1
+Customer  : qerrt
+Table     : 4
+Date/Time : 01-04-2026 09:54:49
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Dal Makhani          Rs. 200.00
+[N] Fish Amritsari       Rs. 180.00
+[V] Veg Spring Roll      Rs.  90.00
+[N] Chicken Wings        Rs. 160.00
+[N] Fish Amritsari       Rs. 180.00
+[V] Dal Makhani          Rs. 200.00
+------------------------------------------
+TOTAL                    Rs.1010.00
+==========================================
+Payment   : UPI
+Status    : PAID
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 1
+Customer  : aslam
+Table     : 67
+Date/Time : 01-04-2026 10:02:19
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Dal Makhani          Rs. 200.00
+[N] Fish Amritsari       Rs. 180.00
+[N] Chicken Wings        Rs. 160.00
+[V] Veg Spring Roll      Rs.  90.00
+[N] Butter Chicken       Rs. 280.00
+[V] French Fries         Rs. 100.00
+------------------------------------------
+TOTAL                    Rs.1010.00
+==========================================
+Payment   : Pending
+Status    : PENDING
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 1
+Customer  : aslam
+Table     : 67
+Date/Time : 01-04-2026 10:02:19
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Dal Makhani          Rs. 200.00
+[N] Fish Amritsari       Rs. 180.00
+[N] Chicken Wings        Rs. 160.00
+[V] Veg Spring Roll      Rs.  90.00
+[N] Butter Chicken       Rs. 280.00
+[V] French Fries         Rs. 100.00
+------------------------------------------
+TOTAL                    Rs.1010.00
+==========================================
+Payment   : Cash
+Status    : PAID
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 2
+Customer  : adsf
+Table     : 6
+Date/Time : 01-04-2026 10:13:33
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Dal Makhani          Rs. 200.00
+[N] Fish Amritsari       Rs. 180.00
+[N] Chicken Wings        Rs. 160.00
+------------------------------------------
+TOTAL                    Rs. 540.00
+==========================================
+Payment   : Pending
+Status    : PENDING
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 2
+Customer  : adsf
+Table     : 6
+Date/Time : 01-04-2026 10:13:33
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Dal Makhani          Rs. 200.00
+[N] Fish Amritsari       Rs. 180.00
+[N] Chicken Wings        Rs. 160.00
+------------------------------------------
+TOTAL                    Rs. 540.00
+==========================================
+Payment   : UPI
+Status    : PAID
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 1
+Customer  : dfs
+Table     : e
+Date/Time : 01-04-2026 10:44:47
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Dal Makhani          Rs. 200.00
+[N] Fish Amritsari       Rs. 180.00
+------------------------------------------
+TOTAL                    Rs. 380.00
+==========================================
+Payment   : Pending
+Status    : PENDING
+
+==========================================
+          RESTAURANT BILL RECEIPT         
+==========================================
+Order ID  : 1
+Customer  : dfs
+Table     : e
+Date/Time : 01-04-2026 10:44:47
+------------------------------------------
+T   Item                      Price
+------------------------------------------
+[V] Dal Makhani          Rs. 200.00
+[N] Fish Amritsari       Rs. 180.00
+------------------------------------------
+TOTAL                    Rs. 380.00
+==========================================
+Payment   : Card
+Status    : PAID
+
